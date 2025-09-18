@@ -138,12 +138,13 @@ Partial Class Form1
         ' 
         ' btnShow
         ' 
+        btnShow.BackColor = SystemColors.ButtonFace
         btnShow.Location = New Point(364, 297)
         btnShow.Name = "btnShow"
         btnShow.Size = New Size(121, 29)
         btnShow.TabIndex = 8
         btnShow.Text = "Show Result"
-        btnShow.UseVisualStyleBackColor = True
+        btnShow.UseVisualStyleBackColor = False
         ' 
         ' Form1
         ' 
